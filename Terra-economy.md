@@ -4,6 +4,7 @@ Terra describes itself as a price-stable cryptocurrency aimed at mass adoption. 
 
 # Miners 
 Terra aims to be a family of cryptocurrencies that are each pegged to the world’s major currencies. Terra currencies pegged to USD, EUR, CNY, JPY, GBP, KRW, and the IMF SDR (Special drawing rights refer to an international type of monetary reserve currency created by the International Monetary Fund). The right to estimate the true exchange rate is provided to miners - decentralized price oracle. In order to become a miner, one must demonstrate investment in the Terra protocol by staking their Luna tokens (the second native cryptocurrency of the protocol) to participate in Proof of Stake consensus. Miners vote a target price for Terra with a weight that is equal to their Luna stake. Oracle determines the price as the weighted median of the votes. The miners who vote within either 1std or 1% of the outcome are rewarded with a cash flow over the next X blocks. The miners who don't meet the above receive nothing.
+
 At every block period, the protocol elects a block producer among the set of staked miners, who is tasked with aggregating transactions and achieving consensus among miners on the next block. Miners are elected at a frequency that is proportional to their Luna stake. In that sense, Luna represents mining power in the Terra network. Miners acquire and stake Luna to participate in the consensus mechanism and secure the network as a result. They are also the first line of defense against Terra volatility.
 
 # Stabilization Mechanisms
